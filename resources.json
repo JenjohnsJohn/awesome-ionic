@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Ionic UI",
+    "url": "https://ionicframework.com/docs/components",
+    "reason": "Prototype the modal and date field with platform-adaptive controls."
+  },
+  {
+    "name": "Ionic React",
+    "url": "https://ionicframework.com/docs/react/overview",
+    "reason": "Use existing React hooks when the surrounding app already uses React."
+  },
+  {
+    "name": "Ionic Angular",
+    "url": "https://ionicframework.com/docs/angular/overview",
+    "reason": "Prefer Angular bindings when relying on an existing Angular forms layer."
+  },
+  {
+    "name": "Ionic Vue",
+    "url": "https://ionicframework.com/docs/vue/overview",
+    "reason": "Reuse reactive Vue models across steps."
+  },
+  {
+    "name": "Capacitor",
+    "url": "https://capacitorjs.com/docs",
+    "reason": "Add a native shell once the web navigation behavior is reproducible."
+  }
+]
